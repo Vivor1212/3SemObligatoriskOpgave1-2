@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35707.178 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Sem3Library", "Sem3Library\Sem3Library.csproj", "{B1E77C95-2E6E-4CFB-A8A7-0698D80173A1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Sem3Library.Tests", "Sem3Library.Tests\Sem3Library.Tests.csproj", "{83EF20C9-F79D-4EA6-A50C-C111C257EADF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B1E77C95-2E6E-4CFB-A8A7-0698D80173A1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B1E77C95-2E6E-4CFB-A8A7-0698D80173A1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B1E77C95-2E6E-4CFB-A8A7-0698D80173A1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B1E77C95-2E6E-4CFB-A8A7-0698D80173A1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{83EF20C9-F79D-4EA6-A50C-C111C257EADF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{83EF20C9-F79D-4EA6-A50C-C111C257EADF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{83EF20C9-F79D-4EA6-A50C-C111C257EADF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{83EF20C9-F79D-4EA6-A50C-C111C257EADF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
